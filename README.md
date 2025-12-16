@@ -22,6 +22,9 @@
 
 ## Table of Contents
 
+> ⚠️ **Fork notice:** This repository is forked from [`coinbase/agentkit`](https://github.com/coinbase/agentkit).  
+> Official documentation: https://docs.cdp.coinbase.com/agentkit/docs/welcome
+
 - [📖 Overview](#-overview)
 - [🚀 Quickstart](#-quickstart)
   - [Node.js](#nodejs)
