@@ -310,6 +310,11 @@ AgentKit is proud to have support for the following protocols, frameworks, walle
 
 Note: We support all EVM and SVM networks, with deep protocol support for the above networks. Please don't hesitate to make contributions to add more support for your preferred networks.
 
+## Contributing
+- General guidelines: [`CONTRIBUTING.md`](./CONTRIBUTING.md)
+- Python packages: [`CONTRIBUTING-PYTHON.md`](./CONTRIBUTING-PYTHON.md)
+- TypeScript packages: [`CONTRIBUTING-TYPESCRIPT.md`](./CONTRIBUTING-TYPESCRIPT.md)
+
 ## 📝 License
 
 AgentKit is licensed under the [Apache-2.0](LICENSE.md) license.
