@@ -194,6 +194,10 @@ agentkit/
 
 - To see a list of actions and frameworks we'd love to see open-source contributions for, see [WISHLIST.md](./WISHLIST.md).
 - To understand the process for contributing to AgentKit, see [CONTRIBUTING.md](./CONTRIBUTING.md).
+- General guidelines: [`CONTRIBUTING.md`](./CONTRIBUTING.md)
+- Python packages: [`CONTRIBUTING-PYTHON.md`](./CONTRIBUTING-PYTHON.md)
+- TypeScript packages: [`CONTRIBUTING-TYPESCRIPT.md`](./CONTRIBUTING-TYPESCRIPT.md)
+
 
 ## 📜 Documentation
 
